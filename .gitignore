@@ -1,0 +1,63 @@
+# Secrets
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code / OS files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Model / binary / log files
+*.pt
+*.log
+
+# Large raw data
+# To avoid uploading raw frame folders to GitHub
+data/raw/# Do not upload dataset or large raw files
+data/
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# Do not upload secrets
+.env
+
+# Do not upload model weights
+*.pt
+*.pth
+*.onnx
+
+# Python cache and notebook checkpoints
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Do not upload dataset or large raw files
+data/
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# Do not upload secrets
+.env
+
+# Do not upload model weights
+*.pt
+*.pth
+*.onnx
+
+# Python cache and notebook checkpoints
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+

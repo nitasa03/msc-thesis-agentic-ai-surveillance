@@ -1,0 +1,9 @@
+pandas
+numpy
+Pillow
+matplotlib
+ultralytics
+openai
+jupyter
+notebook
+ipykernel
